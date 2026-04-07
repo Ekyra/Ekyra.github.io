@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Study Planner — Study Buddy AI</title>
+  <meta name="description" content="AI-powered study planner that creates personalized daily, weekly, and monthly study plans tailored to your goals and exam timeline." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="inner-pages.css" />
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <main>
+
+    <!-- ═══ PAGE HERO ═══ -->
+    <section class="page-hero inner-hero">
+      <div class="ih-orb ih-orb-1"></div>
+      <div class="ih-orb ih-orb-2"></div>
+      <div class="container" style="position:relative;z-index:1">
+        <div class="inner-hero-grid">
+          <div class="inner-hero-content">
+            <div class="breadcrumb">
+              <a href="index.html">Home</a> <span>/</span>
+              <a href="features.html">Features</a> <span>/</span>
+              <span>AI Study Planner</span>
+            </div>
+            <div class="icon-box icon-box-lg mt-20" style="background:rgba(37,99,235,0.15);border-color:rgba(37,99,235,0.35)">🧠</div>
+            <h1 class="mt-20">AI Study Planner</h1>
+            <p class="hero-subline mt-16">Stop wondering what to study. Your AI builds a complete, intelligent plan — daily, weekly, monthly — and adjusts it automatically as you progress.</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;">
+              <a href="signup.html" class="btn btn-primary btn-lg">Build My Study Plan →</a>
+              <a href="#demo" class="btn btn-secondary">See Demo</a>
+            </div>
+            <div class="hero-chips mt-24">
+              <span class="badge badge-blue">📅 Daily Plans</span>
+              <span class="badge badge-cyan">📆 Weekly Goals</span>
+              <span class="badge badge-green">🔄 Auto-adjust</span>
+              <span class="badge badge-amber">🎯 Smart Priority</span>
+            </div>
+          </div>
+          <div class="inner-hero-visual">
+            <!-- Planner demo card -->
+            <div class="planner-demo-card">
+              <div class="pdc-header">
+                <span>🧠 AI Study Planner</span>
+                <span class="badge badge-green">● Live</span>
+              </div>
+              <div class="pdc-body">
+                <div class="pdc-week-row">
+                  <div class="pdc-day-col">
+                    <span class="pdc-day-label">MON</span>
+                    <div class="pdc-block blue">📐 Math<span>4:30–5:30</span></div>
+                    <div class="pdc-block cyan">📖 English<span>7:00–7:45</span></div>
+                    <div class="pdc-block amber">🔄 Revision<span>9:00–9:30</span></div>
+                  </div>
+                  <div class="pdc-day-col active-day">
+                    <span class="pdc-day-label">TUE <span class="today-dot">today</span></span>
+                    <div class="pdc-block purple">⚛ Physics<span>4:30–6:00</span></div>
+                    <div class="pdc-block green">🧬 Biology<span>7:00–7:45</span></div>
+                    <div class="pdc-block amber">🔄 Revision<span>9:00–9:30</span></div>
+                  </div>
+                  <div class="pdc-day-col">
+                    <span class="pdc-day-label">WED</span>
+                    <div class="pdc-block blue">📐 Math<span>4:30–6:00</span></div>
+                    <div class="pdc-block red">⚗ Chemistry<span>7:00–8:00</span></div>
+                    <div class="pdc-block amber">🔄 Revision<span>9:00–9:30</span></div>
+                  </div>
+                </div>
+                <div class="pdc-ai-note">
+                  <span>🤖</span>
+                  <p>Physics moved to 90 mins today — your test is Thursday. Chemistry catch-up scheduled for Wednesday since you missed Monday's session.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ HOW AI PLANNER WORKS ═══ -->
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">The Intelligence Behind It</span>
+          <h2 class="section-title">How the AI builds<br><span class="text-gradient">your perfect plan.</span></h2>
+        </div>
+        <div class="planner-process mt-48">
+          <div class="pp-step reveal">
+            <div class="pp-step-num">1</div>
+            <div class="pp-step-icon">📋</div>
+            <h4>You Share Your Context</h4>
+            <p>Class, subjects, exam dates, daily available hours, weak topics, coaching schedule, and goals. Takes 90 seconds.</p>
+          </div>
+          <div class="pp-arrow reveal reveal-delay-1">→</div>
+          <div class="pp-step reveal reveal-delay-1">
+            <div class="pp-step-num">2</div>
+            <div class="pp-step-icon">🧠</div>
+            <h4>AI Analyzes Everything</h4>
+            <p>The AI maps your entire syllabus, calculates time requirements, identifies priority gaps, and accounts for your real daily schedule.</p>
+          </div>
+          <div class="pp-arrow reveal reveal-delay-2">→</div>
+          <div class="pp-step reveal reveal-delay-2">
+            <div class="pp-step-num">3</div>
+            <div class="pp-step-icon">📅</div>
+            <h4>Full Plan Generated</h4>
+            <p>Daily tasks, weekly goals, monthly milestones, revision cycles — all created instantly and ready to use.</p>
+          </div>
+          <div class="pp-arrow reveal reveal-delay-3">→</div>
+          <div class="pp-step reveal reveal-delay-3">
+            <div class="pp-step-num">4</div>
+            <div class="pp-step-icon">🔄</div>
+            <h4>Continuous Adaptation</h4>
+            <p>Missed a session? Scored low in a test? The AI detects it and automatically re-optimizes your plan for the next day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ PLAN VIEWS ═══ -->
+    <section class="section" style="background:var(--bg-surface)">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Plan Views</span>
+          <h2 class="section-title">See your study life at<br><span class="text-gradient">every timeframe.</span></h2>
+        </div>
+        <div class="plan-view-tabs mt-32 reveal">
+          <button class="plan-tab active" data-plan="daily">📅 Daily View</button>
+          <button class="plan-tab" data-plan="weekly">📆 Weekly View</button>
+          <button class="plan-tab" data-plan="monthly">🗓️ Monthly View</button>
+        </div>
+
+        <!-- Daily -->
+        <div class="plan-view active" id="plan-daily">
+          <div class="daily-view-grid reveal">
+            <div class="daily-tasks-panel">
+              <div class="dvp-header">
+                <span>📅 Tuesday — Today</span>
+                <span class="badge badge-blue">87% Complete</span>
+              </div>
+              <div class="dvp-body">
+                <div class="dt-item completed"><div class="dt-check">✓</div><div class="dt-info"><strong>Math — Quadratic Equations</strong><span>45 min · 9:00–9:45 AM</span></div><span class="dt-tag">Done</span></div>
+                <div class="dt-item completed"><div class="dt-check">✓</div><div class="dt-info"><strong>English — Essay Structure</strong><span>30 min · 10:00–10:30 AM</span></div><span class="dt-tag">Done</span></div>
+                <div class="dt-item active"><div class="dt-check active-icon">▶</div><div class="dt-info"><strong>Physics — Thermodynamics</strong><span>60 min · Now (4:30 PM)</span></div><span class="dt-tag active-tag">In Progress</span></div>
+                <div class="dt-item"><div class="dt-check empty">○</div><div class="dt-info"><strong>Chemistry — Organic Reactions</strong><span>45 min · 7:00 PM</span></div><span class="dt-tag pending-tag">Pending</span></div>
+                <div class="dt-item"><div class="dt-check empty">○</div><div class="dt-info"><strong>🔄 Revision — Biology flashcards</strong><span>20 min · 9:00 PM</span></div><span class="dt-tag revision-tag">Revision</span></div>
+              </div>
+              <div class="dvp-summary">
+                <span>Total today: 3h 20m</span>
+                <span>Remaining: 1h 45m</span>
+                <span>🔥 Day 14</span>
+              </div>
+            </div>
+            <div class="daily-ai-panel reveal reveal-delay-2">
+              <div class="dai-card">
+                <div class="dai-header"><span>🤖</span> AI Insight for Today</div>
+                <p>You're on track. Physics is your weakest subject this week (54%). The 60-minute deep-dive today should push it to 65%+ — which is your target for Thursday's test.</p>
+              </div>
+              <div class="dai-card" style="margin-top:16px">
+                <div class="dai-header"><span>⚡</span> Smart Suggestions</div>
+                <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:8px">
+                  <li style="display:flex;gap:10px;font-size:0.875rem"><span style="color:var(--blue-bright)">→</span><span>After Physics, take a 15-min break before Chemistry for better retention.</span></li>
+                  <li style="display:flex;gap:10px;font-size:0.875rem"><span style="color:var(--blue-bright)">→</span><span>Biology flashcards tonight cover 8 topics due for spaced repetition review.</span></li>
+                  <li style="display:flex;gap:10px;font-size:0.875rem"><span style="color:var(--blue-bright)">→</span><span>Tomorrow's load is lighter — good day to tackle pending Chemistry notes.</span></li>
+                </ul>
+              </div>
+              <div class="dai-card" style="margin-top:16px">
+                <div class="dai-header"><span>📊</span> Today's Subject Split</div>
+                <div class="mini-bars mt-16">
+                  <div class="mini-bar-row"><span>Math</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="100" style="background:var(--gradient-blue)"></div></div><span style="color:var(--green)">✓</span></div>
+                  <div class="mini-bar-row"><span>English</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="100" style="background:var(--gradient-blue)"></div></div><span style="color:var(--green)">✓</span></div>
+                  <div class="mini-bar-row"><span>Physics</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="0" style="background:linear-gradient(90deg,var(--amber),var(--blue-bright))"></div></div><span style="color:var(--text-muted)">Now</span></div>
+                  <div class="mini-bar-row"><span>Chemistry</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="0"></div></div><span style="color:var(--text-muted)">7 PM</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weekly -->
+        <div class="plan-view" id="plan-weekly">
+          <div class="weekly-grid reveal">
+            <div class="week-header-row">
+              <div class="week-time-col"></div>
+              <div class="week-day-head">Mon</div>
+              <div class="week-day-head">Tue <span class="today-pill">Today</span></div>
+              <div class="week-day-head">Wed</div>
+              <div class="week-day-head">Thu</div>
+              <div class="week-day-head">Fri</div>
+              <div class="week-day-head">Sat</div>
+              <div class="week-day-head">Sun</div>
+            </div>
+            <div class="week-row">
+              <div class="week-time-col">5–7 AM</div>
+              <div class="week-cell blue">Math</div>
+              <div class="week-cell blue">Math</div>
+              <div class="week-cell blue">Math</div>
+              <div class="week-cell">—</div>
+              <div class="week-cell blue">Math</div>
+              <div class="week-cell blue">Math</div>
+              <div class="week-cell gray">Rest</div>
+            </div>
+            <div class="week-row">
+              <div class="week-time-col">9–2 PM</div>
+              <div class="week-cell gray school-cell" style="grid-column:span 5">🏫 School Hours</div>
+              <div class="week-cell cyan">English</div>
+              <div class="week-cell gray">Rest</div>
+            </div>
+            <div class="week-row">
+              <div class="week-time-col">4–6 PM</div>
+              <div class="week-cell cyan">English</div>
+              <div class="week-cell purple today-cell">Physics ●</div>
+              <div class="week-cell red">Chemistry</div>
+              <div class="week-cell red">Chemistry</div>
+              <div class="week-cell green">Biology</div>
+              <div class="week-cell purple">Physics</div>
+              <div class="week-cell gray">Free</div>
+            </div>
+            <div class="week-row">
+              <div class="week-time-col">7–9 PM</div>
+              <div class="week-cell green">Biology</div>
+              <div class="week-cell green today-cell">Biology ●</div>
+              <div class="week-cell cyan">English</div>
+              <div class="week-cell blue">Math</div>
+              <div class="week-cell purple">Physics</div>
+              <div class="week-cell red">Chemistry</div>
+              <div class="week-cell gray">Free</div>
+            </div>
+            <div class="week-row">
+              <div class="week-time-col">9–10 PM</div>
+              <div class="week-cell amber">Revision</div>
+              <div class="week-cell amber today-cell">Revision ●</div>
+              <div class="week-cell amber">Revision</div>
+              <div class="week-cell amber">Revision</div>
+              <div class="week-cell amber">Revision</div>
+              <div class="week-cell amber">Revision</div>
+              <div class="week-cell gray">—</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Monthly -->
+        <div class="plan-view" id="plan-monthly">
+          <div class="monthly-grid reveal">
+            <div class="month-header">
+              <h3>April 2025 — Monthly Goal Map</h3>
+              <span class="badge badge-cyan">Boards in 67 days</span>
+            </div>
+            <div class="month-weeks">
+              <div class="month-week">
+                <div class="mw-label">Week 1 · Apr 1–7</div>
+                <div class="mw-goals">
+                  <div class="mw-goal blue">📐 Math: Chapters 1–3</div>
+                  <div class="mw-goal purple">⚛ Physics: Units 1–2</div>
+                  <div class="mw-goal cyan">📖 English: Essay + Grammar</div>
+                </div>
+                <div class="mw-status done">✓ Completed — 94%</div>
+              </div>
+              <div class="month-week active-week">
+                <div class="mw-label">Week 2 · Apr 8–14 <span style="color:var(--blue-bright)">(Current)</span></div>
+                <div class="mw-goals">
+                  <div class="mw-goal blue">📐 Math: Chapters 4–6</div>
+                  <div class="mw-goal purple">⚛ Physics: Thermodynamics</div>
+                  <div class="mw-goal red">⚗ Chemistry: Organic</div>
+                  <div class="mw-goal amber">🔄 Full revision — Week 1</div>
+                </div>
+                <div class="mw-progress"><div class="progress-bar-track"><div class="progress-bar-fill" data-width="58"></div></div><span style="font-size:0.78rem;color:var(--blue-glow)">58% done</span></div>
+              </div>
+              <div class="month-week">
+                <div class="mw-label">Week 3 · Apr 15–21</div>
+                <div class="mw-goals">
+                  <div class="mw-goal blue">📐 Math: Chapters 7–9</div>
+                  <div class="mw-goal green">🧬 Biology: Chapters 1–4</div>
+                  <div class="mw-goal red">⚗ Chemistry: Inorganic</div>
+                </div>
+                <div class="mw-status upcoming">📅 Upcoming</div>
+              </div>
+              <div class="month-week">
+                <div class="mw-label">Week 4 · Apr 22–30</div>
+                <div class="mw-goals">
+                  <div class="mw-goal amber">🔄 Full Month Revision</div>
+                  <div class="mw-goal purple">⚛ Physics: Mock Test</div>
+                  <div class="mw-goal blue">📐 Math: Practice papers</div>
+                </div>
+                <div class="mw-status upcoming">📅 Upcoming</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SMART FEATURES ═══ -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">What Makes It Smart</span>
+          <h2 class="section-title">Not a calendar.<br><span class="text-gradient">A thinking system.</span></h2>
+        </div>
+        <div class="grid-3 mt-48">
+          <div class="card reveal">
+            <div class="icon-box" style="margin-bottom:16px;background:rgba(37,99,235,0.12);border-color:rgba(37,99,235,0.3)">🎯</div>
+            <h4>Urgency-First Ordering</h4>
+            <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.65;margin-top:8px">AI always puts the most important, time-sensitive content first. Exam in 3 days? That subject gets priority across all sessions.</p>
+          </div>
+          <div class="card reveal reveal-delay-1">
+            <div class="icon-box" style="margin-bottom:16px;background:rgba(6,182,212,0.12);border-color:rgba(6,182,212,0.25)">📉</div>
+            <h4>Weakness Detection</h4>
+            <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.65;margin-top:8px">Automatically identifies your weakest subjects and chapters based on performance data, then increases their allocation in the plan.</p>
+          </div>
+          <div class="card reveal reveal-delay-2">
+            <div class="icon-box" style="margin-bottom:16px;background:rgba(16,185,129,0.1);border-color:rgba(16,185,129,0.2)">🔄</div>
+            <h4>Miss-Session Recovery</h4>
+            <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.65;margin-top:8px">Missed a session? The AI automatically redistributes that content across the next few days without disrupting the overall plan.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-box" style="margin-bottom:16px;background:rgba(139,92,246,0.12);border-color:rgba(139,92,246,0.25)">⚡</div>
+            <h4>Energy-Aware Scheduling</h4>
+            <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.65;margin-top:8px">Hard subjects are scheduled during your peak energy hours. Light topics and revision go into low-energy slots — maximizing output.</p>
+          </div>
+          <div class="card reveal reveal-delay-1">
+            <div class="icon-box" style="margin-bottom:16px;background:rgba(245,158,11,0.1);border-color:rgba(245,158,11,0.2)">🗓️</div>
+            <h4>Exam Countdown Integration</h4>
+            <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.65;margin-top:8px">As your exam date approaches, the plan automatically shifts into revision-heavy mode — ensuring you're reviewing, not cramming.</p>
+          </div>
+          <div class="card reveal reveal-delay-2">
+            <div class="icon-box" style="margin-bottom:16px;background:rgba(239,68,68,0.1);border-color:rgba(239,68,68,0.2)">🧩</div>
+            <h4>Micro-Task Breakdown</h4>
+            <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.65;margin-top:8px">Large chapters become 20–45 minute achievable chunks. No session ever feels overwhelming — just the next small step forward.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CTA ═══ -->
+    <section class="section" style="background:var(--bg-surface)">
+      <div class="container">
+        <div class="cta-box-inner reveal">
+          <h2>Your plan is waiting.<br><span class="text-gradient">It takes 90 seconds to create.</span></h2>
+          <p style="color:var(--text-secondary);max-width:500px;margin:16px auto">Tell the AI about your goals, and it builds your complete personalized plan instantly. Free to start. No credit card.</p>
+          <a href="signup.html" class="btn btn-primary btn-lg mt-24">🧠 Build My AI Study Plan</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="components.js"></script>
+  <script src="nav.js"></script>
+  <script src="inner-pages.js"></script>
+</body>
+</html>

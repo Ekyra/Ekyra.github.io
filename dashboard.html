@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Performance Dashboard — Study Buddy AI</title>
+  <meta name="description" content="Track your academic performance with AI-powered insights, subject-wise analysis, consistency scores, and personalized improvement suggestions." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="inner-pages.css" />
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <main>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="page-hero inner-hero">
+      <div class="ih-orb ih-orb-1" style="background:radial-gradient(circle,rgba(6,182,212,0.14) 0%,transparent 70%)"></div>
+      <div class="ih-orb ih-orb-2"></div>
+      <div class="container" style="position:relative;z-index:1">
+        <div class="inner-hero-grid">
+          <div class="inner-hero-content">
+            <div class="breadcrumb">
+              <a href="index.html">Home</a><span>/</span><a href="features.html">Features</a><span>/</span><span>Dashboard</span>
+            </div>
+            <div class="icon-box icon-box-lg mt-20" style="background:rgba(6,182,212,0.12);border-color:rgba(6,182,212,0.3)">📊</div>
+            <h1 class="mt-20">Performance Dashboard</h1>
+            <p class="hero-subline mt-16">Your complete academic performance in one view. Track every subject, understand every trend, and get AI recommendations that actually make you better.</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;">
+              <a href="signup.html" class="btn btn-primary btn-lg">Open My Dashboard →</a>
+              <a href="#demo" class="btn btn-secondary">See Preview</a>
+            </div>
+            <div class="hero-chips mt-24">
+              <span class="badge badge-cyan">📈 Score Trends</span>
+              <span class="badge badge-blue">🎯 Weak Spots</span>
+              <span class="badge badge-green">🔥 Streaks</span>
+              <span class="badge badge-amber">💡 AI Tips</span>
+            </div>
+          </div>
+          <div class="inner-hero-visual">
+            <!-- Mini dashboard preview -->
+            <div class="dash-preview-card">
+              <div class="dpc-header">
+                <span style="font-weight:700;font-size:0.85rem">📊 My Performance</span>
+                <span class="badge badge-green">● Live</span>
+              </div>
+              <div class="dpc-body">
+                <div class="dpc-top-stats">
+                  <div class="dpc-stat"><span class="text-gradient" style="font-size:1.6rem;font-weight:800;font-family:'Syne',sans-serif">87%</span><p>Overall Score</p></div>
+                  <div class="dpc-stat"><span style="color:var(--green);font-size:1.6rem;font-weight:800;font-family:'Syne',sans-serif">🔥 14</span><p>Day Streak</p></div>
+                  <div class="dpc-stat"><span style="color:var(--amber);font-size:1.6rem;font-weight:800;font-family:'Syne',sans-serif">+31%</span><p>Improvement</p></div>
+                </div>
+                <div style="margin-top:16px">
+                  <p style="font-size:0.72rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:10px">Subject Performance</p>
+                  <div style="display:flex;flex-direction:column;gap:8px">
+                    <div class="sbj-row"><span>📐 Math</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="85" style="background:var(--gradient-blue)"></div></div><span style="color:var(--blue-glow);font-size:0.78rem">85%</span></div>
+                    <div class="sbj-row"><span>📖 English</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="91" style="background:linear-gradient(90deg,var(--green),var(--cyan))"></div></div><span style="color:var(--green);font-size:0.78rem">91% ↑</span></div>
+                    <div class="sbj-row"><span>⚛ Physics</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="54" style="background:linear-gradient(90deg,var(--amber),var(--red))"></div></div><span style="color:var(--amber);font-size:0.78rem">54% ↓</span></div>
+                    <div class="sbj-row"><span>⚗ Chemistry</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="68" style="background:linear-gradient(90deg,var(--purple),var(--blue-bright))"></div></div><span style="color:var(--blue-bright);font-size:0.78rem">68%</span></div>
+                    <div class="sbj-row"><span>🧬 Biology</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="79" style="background:linear-gradient(90deg,var(--green),var(--cyan))"></div></div><span style="color:var(--green);font-size:0.78rem">79%</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ LIVE DASHBOARD DEMO ═══ -->
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Dashboard Preview</span>
+          <h2 class="section-title">Your academic life,<br><span class="text-gradient">fully visible.</span></h2>
+        </div>
+
+        <div class="dashboard-demo mt-48 reveal">
+
+          <!-- Top metric cards -->
+          <div class="dash-metrics">
+            <div class="metric-card">
+              <div class="metric-icon" style="background:rgba(37,99,235,0.12)">📊</div>
+              <div class="metric-body">
+                <span class="metric-value text-gradient">87%</span>
+                <span class="metric-label">Overall Score</span>
+                <span class="metric-change positive">↑ +8% this week</span>
+              </div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon" style="background:rgba(16,185,129,0.1)">🔥</div>
+              <div class="metric-body">
+                <span class="metric-value" style="color:var(--green)">14</span>
+                <span class="metric-label">Study Streak</span>
+                <span class="metric-change positive">Personal best!</span>
+              </div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon" style="background:rgba(245,158,11,0.1)">⚡</div>
+              <div class="metric-body">
+                <span class="metric-value" style="color:var(--amber)">4.2h</span>
+                <span class="metric-label">Daily Average</span>
+                <span class="metric-change positive">↑ +0.5h vs last week</span>
+              </div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon" style="background:rgba(139,92,246,0.1)">🎯</div>
+              <div class="metric-body">
+                <span class="metric-value" style="color:var(--purple)">91%</span>
+                <span class="metric-label">Consistency</span>
+                <span class="metric-change positive">Top 5% of users</span>
+              </div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon" style="background:rgba(239,68,68,0.1)">📉</div>
+              <div class="metric-body">
+                <span class="metric-value" style="color:var(--red)">54%</span>
+                <span class="metric-label">Weakest Subject</span>
+                <span class="metric-change negative">Physics — needs focus</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chart + subjects side by side -->
+          <div class="dash-main-grid">
+
+            <!-- Trend chart (CSS-drawn) -->
+            <div class="dash-chart-card">
+              <div class="dcc-header">
+                <span class="dcc-title">Score Trend — Last 4 Weeks</span>
+                <div class="dcc-legend">
+                  <span><span style="background:var(--blue-bright)"></span> Overall</span>
+                  <span><span style="background:var(--amber)"></span> Physics</span>
+                  <span><span style="background:var(--green)"></span> Math</span>
+                </div>
+              </div>
+              <div class="chart-area">
+                <div class="chart-y-axis">
+                  <span>100%</span><span>80%</span><span>60%</span><span>40%</span><span>20%</span>
+                </div>
+                <div class="chart-lines">
+                  <!-- Overall line -->
+                  <svg class="chart-svg" viewBox="0 0 400 180" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3"/>
+                        <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+                      </linearGradient>
+                      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.2"/>
+                        <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+                      </linearGradient>
+                      <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#10b981" stop-opacity="0.2"/>
+                        <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <!-- Grid -->
+                    <line x1="0" y1="36" x2="400" y2="36" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                    <line x1="0" y1="72" x2="400" y2="72" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                    <line x1="0" y1="108" x2="400" y2="108" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                    <line x1="0" y1="144" x2="400" y2="144" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                    <!-- Overall score area fill -->
+                    <path d="M0,90 L100,80 L200,72 L300,60 L400,32 L400,180 L0,180 Z" fill="url(#g1)" opacity="0.6"/>
+                    <!-- Overall line -->
+                    <polyline points="0,90 100,80 200,72 300,60 400,32" fill="none" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Physics area -->
+                    <path d="M0,130 L100,125 L200,118 L300,112 L400,97 L400,180 L0,180 Z" fill="url(#g2)" opacity="0.5"/>
+                    <!-- Physics line -->
+                    <polyline points="0,130 100,125 200,118 300,112 400,97" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3"/>
+                    <!-- Math area -->
+                    <path d="M0,72 L100,65 L200,55 L300,44 L400,27 L400,180 L0,180 Z" fill="url(#g3)" opacity="0.4"/>
+                    <!-- Math line -->
+                    <polyline points="0,72 100,65 200,55 300,44 400,27" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Dots at end -->
+                    <circle cx="400" cy="32" r="4" fill="#3b82f6"/>
+                    <circle cx="400" cy="97" r="4" fill="#f59e0b"/>
+                    <circle cx="400" cy="27" r="4" fill="#10b981"/>
+                  </svg>
+                </div>
+                <div class="chart-x-axis">
+                  <span>Week 1</span><span>Week 2</span><span>Week 3</span><span>This Week</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Subject breakdown -->
+            <div class="dash-subjects-card">
+              <div class="dcc-header">
+                <span class="dcc-title">Subject Analysis</span>
+                <span class="badge badge-blue">AI Powered</span>
+              </div>
+              <div class="subjects-list">
+                <div class="subject-item">
+                  <div class="si-icon">📐</div>
+                  <div class="si-body">
+                    <div class="si-top"><strong>Mathematics</strong><span style="color:var(--blue-glow)">85%</span></div>
+                    <div class="progress-bar-track" style="margin:6px 0"><div class="progress-bar-fill" data-width="85" style="background:var(--gradient-blue)"></div></div>
+                    <p class="si-status strong">Strong — maintain consistency</p>
+                  </div>
+                </div>
+                <div class="subject-item">
+                  <div class="si-icon">📖</div>
+                  <div class="si-body">
+                    <div class="si-top"><strong>English</strong><span style="color:var(--green)">91% ↑</span></div>
+                    <div class="progress-bar-track" style="margin:6px 0"><div class="progress-bar-fill" data-width="91" style="background:linear-gradient(90deg,var(--green),var(--cyan))"></div></div>
+                    <p class="si-status strong">Excellent — your best subject</p>
+                  </div>
+                </div>
+                <div class="subject-item">
+                  <div class="si-icon">⚛</div>
+                  <div class="si-body">
+                    <div class="si-top"><strong>Physics</strong><span style="color:var(--red)">54% ↓</span></div>
+                    <div class="progress-bar-track" style="margin:6px 0"><div class="progress-bar-fill" data-width="54" style="background:linear-gradient(90deg,var(--red),var(--amber))"></div></div>
+                    <p class="si-status weak">⚠ Weakest — needs immediate focus</p>
+                  </div>
+                </div>
+                <div class="subject-item">
+                  <div class="si-icon">⚗</div>
+                  <div class="si-body">
+                    <div class="si-top"><strong>Chemistry</strong><span style="color:var(--blue-bright)">68%</span></div>
+                    <div class="progress-bar-track" style="margin:6px 0"><div class="progress-bar-fill" data-width="68" style="background:linear-gradient(90deg,var(--purple),var(--blue-bright))"></div></div>
+                    <p class="si-status average">Average — 2 more sessions/week recommended</p>
+                  </div>
+                </div>
+                <div class="subject-item">
+                  <div class="si-icon">🧬</div>
+                  <div class="si-body">
+                    <div class="si-top"><strong>Biology</strong><span style="color:var(--green)">79%</span></div>
+                    <div class="progress-bar-track" style="margin:6px 0"><div class="progress-bar-fill" data-width="79" style="background:linear-gradient(90deg,var(--green),var(--cyan))"></div></div>
+                    <p class="si-status good">Good — revision cycle on track</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI recommendations row -->
+          <div class="dash-ai-row">
+            <div class="dar-card">
+              <div class="dar-icon">🤖</div>
+              <div>
+                <strong>AI Priority Alert</strong>
+                <p>Physics needs 3× more attention this week. Allocate 90 minutes daily to Thermodynamics — your test is in 4 days.</p>
+              </div>
+            </div>
+            <div class="dar-card">
+              <div class="dar-icon">⏱</div>
+              <div>
+                <strong>Time Pattern Detected</strong>
+                <p>Your 4–6 PM sessions have 72% completion vs 48% for 8–10 PM. Shift heavy subjects to afternoon.</p>
+              </div>
+            </div>
+            <div class="dar-card">
+              <div class="dar-icon">🔄</div>
+              <div>
+                <strong>Revision Due</strong>
+                <p>8 topics from the last 3 weeks are due for spaced repetition review. Skipping them will reduce retention by 40%.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ WHAT YOU TRACK ═══ -->
+    <section class="section" style="background:var(--bg-surface)">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Full Visibility</span>
+          <h2 class="section-title">Every metric<br><span class="text-gradient">that matters.</span></h2>
+        </div>
+        <div class="grid-3 mt-48">
+          <div class="card reveal"><div class="icon-box" style="margin-bottom:16px">📈</div><h4>Score Trends</h4><p style="color:var(--text-secondary);font-size:0.9rem;margin-top:8px;line-height:1.65">Weekly and monthly score progression per subject. See exactly where you're improving and where you're falling behind.</p></div>
+          <div class="card reveal reveal-delay-1"><div class="icon-box" style="margin-bottom:16px">🔥</div><h4>Study Streaks</h4><p style="color:var(--text-secondary);font-size:0.9rem;margin-top:8px;line-height:1.65">Track your daily consistency with visual streak calendars. Streaks are proven to build discipline and long-term habits.</p></div>
+          <div class="card reveal reveal-delay-2"><div class="icon-box" style="margin-bottom:16px">⏱</div><h4>Time Analytics</h4><p style="color:var(--text-secondary);font-size:0.9rem;margin-top:8px;line-height:1.65">How much time you actually study vs planned. Identifies your peak productivity hours and wasted time patterns.</p></div>
+          <div class="card reveal"><div class="icon-box" style="margin-bottom:16px">🎯</div><h4>Completion Rate</h4><p style="color:var(--text-secondary);font-size:0.9rem;margin-top:8px;line-height:1.65">What percentage of your daily plan you complete. AI uses this to adjust future plans so they're always achievable.</p></div>
+          <div class="card reveal reveal-delay-1"><div class="icon-box" style="margin-bottom:16px">📉</div><h4>Weakness Map</h4><p style="color:var(--text-secondary);font-size:0.9rem;margin-top:8px;line-height:1.65">Precise identification of your weakest chapters and topics — not just subjects. Fix the exact gaps holding you back.</p></div>
+          <div class="card reveal reveal-delay-2"><div class="icon-box" style="margin-bottom:16px">💡</div><h4>AI Recommendations</h4><p style="color:var(--text-secondary);font-size:0.9rem;margin-top:8px;line-height:1.65">Daily, personalized suggestions based on your performance data. The AI tells you exactly what to do next.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CTA ═══ -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-box-inner reveal">
+          <h2>Ready to see your<br><span class="text-gradient">real academic performance?</span></h2>
+          <p>Connect your study data and watch the dashboard come alive with insights you've never had before.</p>
+          <a href="signup.html" class="btn btn-primary btn-lg mt-24">📊 Open My Dashboard</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="components.js"></script>
+  <script src="nav.js"></script>
+  <script src="inner-pages.js"></script>
+</body>
+</html>

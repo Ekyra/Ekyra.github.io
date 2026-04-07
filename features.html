@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Features — Study Buddy AI</title>
+  <meta name="description" content="Explore all 12 AI-powered features of Study Buddy AI — the complete academic operating system for students." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="features.css" />
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <main>
+
+    <!-- ═══ PAGE HERO ═══ -->
+    <section class="page-hero features-hero">
+      <div class="hero-orb" style="width:500px;height:500px;top:-150px;left:-100px;background:radial-gradient(circle,rgba(37,99,235,0.15) 0%,transparent 70%);position:absolute;filter:blur(80px);pointer-events:none;"></div>
+      <div class="hero-orb" style="width:350px;height:350px;bottom:-80px;right:-60px;background:radial-gradient(circle,rgba(6,182,212,0.1) 0%,transparent 70%);position:absolute;filter:blur(80px);pointer-events:none;"></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="text-center">
+          <span class="section-label">The Full Arsenal</span>
+          <h1 class="display-xl mt-16">
+            12 modules.<br><span class="text-gradient">One AI brain.</span>
+          </h1>
+          <p style="font-size:1.15rem;color:var(--text-secondary);max-width:620px;margin:20px auto 0;line-height:1.75">
+            Every feature exists to solve a real student problem. Together, they form the most complete AI study system ever built for students.
+          </p>
+          <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px;">
+            <a href="signup.html" class="btn btn-primary btn-lg">Start Free — All Features</a>
+            <a href="pricing.html" class="btn btn-secondary btn-lg">View Pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FEATURES FILTER NAV ═══ -->
+    <section class="features-filter-bar">
+      <div class="container">
+        <div class="filter-tabs" id="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All Features</button>
+          <button class="filter-tab" data-filter="planning">Planning</button>
+          <button class="filter-tab" data-filter="learning">Learning</button>
+          <button class="filter-tab" data-filter="focus">Focus</button>
+          <button class="filter-tab" data-filter="progress">Progress</button>
+          <button class="filter-tab" data-filter="memory">Memory</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FEATURES GRID ═══ -->
+    <section class="section features-deep">
+      <div class="container">
+        <div class="features-deep-grid" id="features-grid">
+
+          <!-- 1 — AI Study Planner -->
+          <article class="fd-card fd-card-hero reveal" data-category="planning" id="f-planner">
+            <div class="fd-card-glow" style="background:radial-gradient(ellipse,rgba(37,99,235,0.2) 0%,transparent 70%)"></div>
+            <div class="fd-card-inner">
+              <div class="fd-left">
+                <div class="fd-number mono">01</div>
+                <div class="icon-box icon-box-lg" style="background:rgba(37,99,235,0.12);border-color:rgba(37,99,235,0.3)">🧠</div>
+                <h2>AI Study Planner</h2>
+                <p class="fd-desc">Your AI doesn't just suggest what to study — it builds a complete, intelligent, personalized academic system from scratch. Give it your goals, your timeline, and your weak spots. It handles everything else.</p>
+                <div class="fd-bullets">
+                  <div class="fd-bullet"><span>📅</span><div><strong>Daily, Weekly & Monthly Plans</strong><p>Automatically generated and updated every day based on your performance and progress.</p></div></div>
+                  <div class="fd-bullet"><span>⚡</span><div><strong>Smart Task Prioritization</strong><p>AI ranks tasks by urgency, weakness level, and exam proximity — so you always study what matters most.</p></div></div>
+                  <div class="fd-bullet"><span>🔄</span><div><strong>Auto-Adjust on Miss</strong><p>Missed a session? The AI redistributes that content automatically — no manual rescheduling needed.</p></div></div>
+                  <div class="fd-bullet"><span>🎯</span><div><strong>Goal Breakdown Engine</strong><p>Massive syllabus? AI breaks it into small, achievable daily chunks so it never feels overwhelming.</p></div></div>
+                </div>
+                <a href="planner.html" class="btn btn-primary mt-24">Open AI Planner →</a>
+              </div>
+              <div class="fd-right">
+                <div class="fd-mockup planner-mockup">
+                  <div class="mock-header">
+                    <span class="mock-title">🧠 AI Study Planner</span>
+                    <span class="badge badge-green">● Active</span>
+                  </div>
+                  <div class="mock-body">
+                    <div class="planner-week">
+                      <div class="pw-day active">
+                        <span class="pw-label">Mon</span>
+                        <div class="pw-bar" style="height:80%;background:var(--gradient-blue)"></div>
+                        <span class="pw-val">4.5h</span>
+                      </div>
+                      <div class="pw-day">
+                        <span class="pw-label">Tue</span>
+                        <div class="pw-bar" style="height:65%;background:var(--gradient-blue);opacity:0.7"></div>
+                        <span class="pw-val">3.5h</span>
+                      </div>
+                      <div class="pw-day">
+                        <span class="pw-label">Wed</span>
+                        <div class="pw-bar" style="height:90%;background:var(--gradient-blue)"></div>
+                        <span class="pw-val">5h</span>
+                      </div>
+                      <div class="pw-day">
+                        <span class="pw-label">Thu</span>
+                        <div class="pw-bar" style="height:55%;background:var(--gradient-blue);opacity:0.6"></div>
+                        <span class="pw-val">3h</span>
+                      </div>
+                      <div class="pw-day">
+                        <span class="pw-label">Fri</span>
+                        <div class="pw-bar" style="height:70%;background:var(--gradient-blue);opacity:0.75"></div>
+                        <span class="pw-val">4h</span>
+                      </div>
+                      <div class="pw-day">
+                        <span class="pw-label">Sat</span>
+                        <div class="pw-bar" style="height:100%;background:linear-gradient(180deg,var(--cyan),var(--blue-bright))"></div>
+                        <span class="pw-val">6h</span>
+                      </div>
+                      <div class="pw-day">
+                        <span class="pw-label">Sun</span>
+                        <div class="pw-bar" style="height:40%;background:rgba(139,92,246,0.6)"></div>
+                        <span class="pw-val">2h</span>
+                      </div>
+                    </div>
+                    <div class="mock-divider"></div>
+                    <p class="mock-label">Today's Priority Tasks</p>
+                    <div class="mock-task-list">
+                      <div class="mock-task done">✓ Math — Trigonometry basics (45m)</div>
+                      <div class="mock-task active">▶ Physics — Newton's Laws (now · 60m)</div>
+                      <div class="mock-task">○ Chemistry — Periodic table (3:30 PM)</div>
+                      <div class="mock-task">○ Revision — English grammar (6:00 PM)</div>
+                    </div>
+                    <div class="mock-ai-tip">
+                      <span>🤖</span>
+                      <p>Physics is your weakest subject. Spending 60min today puts you back on track for next week's test.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 — Performance Dashboard -->
+          <article class="fd-card reveal reveal-delay-1" data-category="progress" id="f-dashboard">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(6,182,212,0.12);border-color:rgba(6,182,212,0.25)">📊</div>
+                <div class="fd-number mono" style="margin-left:auto">02</div>
+              </div>
+              <h3>Performance Intelligence Dashboard</h3>
+              <p class="fd-desc-sm">See your academic life in full clarity — subject strengths, consistency, wasted time, and AI-generated improvement paths. Not just data, but meaning.</p>
+              <div class="fd-mini-visual">
+                <div class="mini-bars">
+                  <div class="mini-bar-row"><span>Math</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="85" style="background:var(--gradient-blue)"></div></div><span style="color:var(--blue-glow)">85%</span></div>
+                  <div class="mini-bar-row"><span>Science</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="72" style="background:linear-gradient(90deg,var(--cyan),var(--blue-bright))"></div></div><span style="color:var(--cyan)">72%</span></div>
+                  <div class="mini-bar-row"><span>English</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="91" style="background:linear-gradient(90deg,var(--green),var(--cyan))"></div></div><span style="color:var(--green)">91%</span></div>
+                  <div class="mini-bar-row"><span>History</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="48" style="background:linear-gradient(90deg,var(--amber),var(--red))"></div></div><span style="color:var(--amber)">48% ↓</span></div>
+                </div>
+              </div>
+              <div class="fd-tags">
+                <span>📈 Score trends</span><span>⏱ Time tracking</span><span>🎯 Weak spots</span><span>💡 AI tips</span>
+              </div>
+              <a href="dashboard.html" class="btn btn-ghost" style="padding:0;margin-top:12px;">Open Dashboard →</a>
+            </div>
+          </article>
+
+          <!-- 3 — Timetable -->
+          <article class="fd-card reveal reveal-delay-2" data-category="planning" id="f-timetable">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(139,92,246,0.12);border-color:rgba(139,92,246,0.25)">🗓️</div>
+                <div class="fd-number mono" style="margin-left:auto">03</div>
+              </div>
+              <h3>Smart Timetable Generator</h3>
+              <p class="fd-desc-sm">AI builds a realistic timetable that fits around your actual life — school, coaching, meals, sleep — and automatically reschedules anything you miss.</p>
+              <div class="fd-timetable-preview">
+                <div class="ttp-row header"><span>Time</span><span>Mon</span><span>Tue</span><span>Wed</span></div>
+                <div class="ttp-row"><span class="time-col">6–7 AM</span><span class="ttp-cell blue">Math</span><span class="ttp-cell cyan">English</span><span class="ttp-cell blue">Math</span></div>
+                <div class="ttp-row"><span class="time-col">7–9 AM</span><span class="ttp-cell gray">School</span><span class="ttp-cell gray">School</span><span class="ttp-cell gray">School</span></div>
+                <div class="ttp-row"><span class="time-col">5–7 PM</span><span class="ttp-cell purple">Physics</span><span class="ttp-cell green">Bio</span><span class="ttp-cell purple">Physics</span></div>
+                <div class="ttp-row"><span class="time-col">8–9 PM</span><span class="ttp-cell amber">Revision</span><span class="ttp-cell amber">Revision</span><span class="ttp-cell amber">Revision</span></div>
+              </div>
+              <div class="fd-tags">
+                <span>⚡ Auto-reschedule</span><span>😴 Sleep-aware</span><span>📆 Exam mode</span>
+              </div>
+              <a href="timetable.html" class="btn btn-ghost" style="padding:0;margin-top:12px;">Build Timetable →</a>
+            </div>
+          </article>
+
+          <!-- 4 — Doubt Solver (hero) -->
+          <article class="fd-card fd-card-hero reveal" data-category="learning" id="f-doubt">
+            <div class="fd-card-glow" style="background:radial-gradient(ellipse,rgba(6,182,212,0.15) 0%,transparent 70%)"></div>
+            <div class="fd-card-inner">
+              <div class="fd-left">
+                <div class="fd-number mono">04</div>
+                <div class="icon-box icon-box-lg" style="background:rgba(6,182,212,0.12);border-color:rgba(6,182,212,0.25)">💬</div>
+                <h2>AI Doubt Solver & Tutor</h2>
+                <p class="fd-desc">No teacher available at 11 PM? No problem. Ask any academic question and get a clear, step-by-step explanation instantly. The AI adapts its depth to your level — simple for beginners, advanced for toppers.</p>
+                <div class="fd-bullets">
+                  <div class="fd-bullet"><span>🗣️</span><div><strong>Natural Language Questions</strong><p>Ask exactly how you'd ask a teacher. No special format, no commands. Just type your doubt.</p></div></div>
+                  <div class="fd-bullet"><span>📐</span><div><strong>All Subjects Supported</strong><p>Math, Physics, Chemistry, Biology, English, History, Geography, Economics — and more.</p></div></div>
+                  <div class="fd-bullet"><span>🔍</span><div><strong>Conceptual Understanding</strong><p>Not just the answer — the AI explains the thinking process, common mistakes, and related concepts.</p></div></div>
+                  <div class="fd-bullet"><span>🎚️</span><div><strong>Adaptive Difficulty</strong><p>Struggling? Get a simpler explanation. Advanced student? Get the deeper theory. One click to switch.</p></div></div>
+                </div>
+                <a href="doubt-solver.html" class="btn btn-primary mt-24">Ask a Doubt Now →</a>
+              </div>
+              <div class="fd-right">
+                <div class="fd-mockup chat-mockup">
+                  <div class="mock-header">
+                    <div style="display:flex;align-items:center;gap:8px">
+                      <div style="width:32px;height:32px;border-radius:50%;background:var(--gradient-blue);display:flex;align-items:center;justify-content:center;font-size:0.9rem">🧠</div>
+                      <div>
+                        <p style="font-size:0.8rem;font-weight:700">Study Buddy AI</p>
+                        <p style="font-size:0.7rem;color:var(--green)">● Solving doubts 24/7</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mock-body" style="padding:16px;display:flex;flex-direction:column;gap:10px;">
+                    <div class="dc-msg user-msg">What is Newton's 2nd Law? Give me an example.</div>
+                    <div class="dc-msg ai-msg">
+                      <strong>Newton's 2nd Law: F = ma</strong><br><br>
+                      Force equals mass × acceleration.<br><br>
+                      📦 <strong>Example:</strong> Push a 5 kg box with 20 N of force:<br>
+                      <span style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;color:var(--cyan)">a = F/m = 20/5 = 4 m/s²</span><br><br>
+                      <em style="color:var(--text-muted);font-size:0.78rem">More mass = more force needed for same acceleration.</em>
+                    </div>
+                    <div class="dc-msg user-msg">Make it simpler for me</div>
+                    <div class="dc-msg ai-msg" style="background:rgba(16,185,129,0.06);border-color:rgba(16,185,129,0.2)">
+                      🛒 <strong>Shopping cart analogy:</strong><br>
+                      Empty cart → easy to push (low mass)<br>
+                      Full cart → harder to push (high mass)<br><br>
+                      Same push, heavier object = slower acceleration. That's it! ✅
+                    </div>
+                  </div>
+                  <div class="mock-input-bar">
+                    <span style="font-size:0.8rem;color:var(--text-muted)">Ask your next doubt...</span>
+                    <button class="btn btn-primary btn-sm">Ask</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 — Focus Mode -->
+          <article class="fd-card reveal" data-category="focus" id="f-focus">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(239,68,68,0.1);border-color:rgba(239,68,68,0.2)">🎯</div>
+                <div class="fd-number mono" style="margin-left:auto">05</div>
+              </div>
+              <h3>App & Distraction Blocking</h3>
+              <p class="fd-desc-sm">Enter deep-work mode. Block every app, notification, and website that pulls you away. Your focus score updates live — making discipline feel like a game you're winning.</p>
+              <div class="focus-ring-preview">
+                <div class="focus-ring">
+                  <div class="focus-ring-inner">
+                    <span class="focus-time">23:45</span>
+                    <span class="focus-label">remaining</span>
+                  </div>
+                </div>
+                <div class="focus-stats-mini">
+                  <div><span class="text-gradient" style="font-weight:800;font-size:1.1rem">92</span><p style="font-size:0.7rem;color:var(--text-muted)">Focus Score</p></div>
+                  <div><span style="color:var(--red);font-weight:800;font-size:1.1rem">2</span><p style="font-size:0.7rem;color:var(--text-muted)">Distractions</p></div>
+                  <div><span style="color:var(--green);font-weight:800;font-size:1.1rem">4</span><p style="font-size:0.7rem;color:var(--text-muted)">Sessions Done</p></div>
+                </div>
+              </div>
+              <div class="fd-tags">
+                <span>🚫 App blocking</span><span>⏱ Pomodoro</span><span>📊 Focus report</span>
+              </div>
+              <a href="focus-mode.html" class="btn btn-ghost" style="padding:0;margin-top:12px;">Enter Focus Mode →</a>
+            </div>
+          </article>
+
+          <!-- 6 — Achievements -->
+          <article class="fd-card reveal reveal-delay-1" data-category="progress" id="f-achievements">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(245,158,11,0.1);border-color:rgba(245,158,11,0.2)">🏆</div>
+                <div class="fd-number mono" style="margin-left:auto">06</div>
+              </div>
+              <h3>Achievement & Gamification System</h3>
+              <p class="fd-desc-sm">Discipline shouldn't feel like punishment. Earn badges, maintain streaks, level up, and unlock rewards as you study consistently. Motivation built into every session.</p>
+              <div class="achievements-preview">
+                <div class="ach-badge earned" data-tooltip="14-day streak!">🔥</div>
+                <div class="ach-badge earned" data-tooltip="First 100 doubts solved">💬</div>
+                <div class="ach-badge earned" data-tooltip="Top 10% this week">⭐</div>
+                <div class="ach-badge earned" data-tooltip="Night Owl — studied after 10 PM">🦉</div>
+                <div class="ach-badge locked" data-tooltip="30-day streak (locked)">🎯</div>
+                <div class="ach-badge locked" data-tooltip="Perfect week (locked)">💎</div>
+                <div class="ach-badge locked" data-tooltip="Subject master (locked)">👑</div>
+                <div class="ach-badge locked" data-tooltip="100-day warrior (locked)">⚔️</div>
+              </div>
+              <div class="level-bar">
+                <div style="display:flex;justify-content:space-between;font-size:0.75rem;color:var(--text-muted);margin-bottom:6px">
+                  <span>Level 7 — Scholar</span><span>2,340 / 3,000 XP</span>
+                </div>
+                <div class="progress-bar-track"><div class="progress-bar-fill" data-width="78"></div></div>
+              </div>
+              <a href="achievements.html" class="btn btn-ghost" style="padding:0;margin-top:12px;">See All Badges →</a>
+            </div>
+          </article>
+
+          <!-- 7 — Smart Alarm -->
+          <article class="fd-card reveal reveal-delay-2" data-category="planning" id="f-alarm">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(37,99,235,0.12);border-color:rgba(37,99,235,0.25)">⏰</div>
+                <div class="fd-number mono" style="margin-left:auto">07</div>
+              </div>
+              <h3>Smart Alarm & Wake-up System</h3>
+              <p class="fd-desc-sm">Not your average alarm. Study Buddy AI's alarm system knows your timetable, wakes you with your mission for the day, and sends session reminders exactly when you need them.</p>
+              <div class="alarm-preview">
+                <div class="alarm-clock">
+                  <div class="alarm-time">06:00</div>
+                  <div class="alarm-label">Mission Start Mode</div>
+                  <div class="alarm-mission">
+                    <span>🎯</span>
+                    <p>Today: 5h study · Physics test Thursday · 3 chapters pending</p>
+                  </div>
+                </div>
+              </div>
+              <div class="fd-tags">
+                <span>🌅 Mission Start</span><span>📲 Smart reminders</span><span>😴 Sleep routine</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8 — Revision System (hero) -->
+          <article class="fd-card fd-card-hero reveal" data-category="memory" id="f-revision">
+            <div class="fd-card-glow" style="background:radial-gradient(ellipse,rgba(139,92,246,0.15) 0%,transparent 70%)"></div>
+            <div class="fd-card-inner">
+              <div class="fd-left">
+                <div class="fd-number mono">08</div>
+                <div class="icon-box icon-box-lg" style="background:rgba(139,92,246,0.12);border-color:rgba(139,92,246,0.25)">🔄</div>
+                <h2>Revision & Memory System</h2>
+                <p class="fd-desc">The #1 reason students fail isn't that they didn't study — it's that they forgot what they studied. Study Buddy AI's spaced repetition engine ensures long-term retention, automatically.</p>
+                <div class="fd-bullets">
+                  <div class="fd-bullet"><span>🧬</span><div><strong>Spaced Repetition Engine</strong><p>Topics are automatically scheduled for review at the exact time your brain is about to forget them — maximizing retention with minimum effort.</p></div></div>
+                  <div class="fd-bullet"><span>🃏</span><div><strong>Auto-Generated Flashcards</strong><p>AI converts your notes and study sessions into bite-sized flashcard decks for quick review sessions.</p></div></div>
+                  <div class="fd-bullet"><span>📋</span><div><strong>Last-Minute Review Sheets</strong><p>Night before the exam? Get a smart summary of the most important points from everything you've studied.</p></div></div>
+                  <div class="fd-bullet"><span>📅</span><div><strong>Revision Calendar</strong><p>Never wonder what to revise. Your revision schedule is automatically built and updated as you learn new things.</p></div></div>
+                </div>
+                <a href="revisions.html" class="btn btn-primary mt-24">Start Revising →</a>
+              </div>
+              <div class="fd-right">
+                <div class="fd-mockup revision-mockup">
+                  <div class="mock-header">
+                    <span class="mock-title">🔄 Revision Planner</span>
+                    <span class="badge badge-cyan">Spaced Rep</span>
+                  </div>
+                  <div class="mock-body" style="padding:16px">
+                    <p class="mock-label" style="margin-bottom:12px">Due for review today</p>
+                    <div class="rev-card urgent">
+                      <div><strong>Photosynthesis</strong><p style="font-size:0.72rem;color:var(--red)">⚠ Last seen 14 days ago — critical</p></div>
+                      <button class="btn btn-sm btn-primary">Review</button>
+                    </div>
+                    <div class="rev-card">
+                      <div><strong>Newton's Laws</strong><p style="font-size:0.72rem;color:var(--text-muted)">Last seen 7 days ago</p></div>
+                      <button class="btn btn-sm btn-secondary">Review</button>
+                    </div>
+                    <div class="rev-card">
+                      <div><strong>Quadratic Formula</strong><p style="font-size:0.72rem;color:var(--text-muted)">Last seen 3 days ago</p></div>
+                      <button class="btn btn-sm btn-secondary">Review</button>
+                    </div>
+                    <div class="mock-divider" style="margin:14px 0"></div>
+                    <p class="mock-label" style="margin-bottom:10px">Memory strength</p>
+                    <div class="mini-bars">
+                      <div class="mini-bar-row"><span style="font-size:0.75rem">Photosynthesis</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="22" style="background:linear-gradient(90deg,var(--red),var(--amber))"></div></div><span style="font-size:0.7rem;color:var(--red)">22%</span></div>
+                      <div class="mini-bar-row"><span style="font-size:0.75rem">Newton's Laws</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="58" style="background:linear-gradient(90deg,var(--amber),var(--cyan))"></div></div><span style="font-size:0.7rem;color:var(--amber)">58%</span></div>
+                      <div class="mini-bar-row"><span style="font-size:0.75rem">Quadratic</span><div class="progress-bar-track" style="flex:1"><div class="progress-bar-fill" data-width="81" style="background:var(--gradient-blue)"></div></div><span style="font-size:0.7rem;color:var(--green)">81%</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9 — Analytics -->
+          <article class="fd-card reveal" data-category="progress" id="f-analytics">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(16,185,129,0.1);border-color:rgba(16,185,129,0.2)">📈</div>
+                <div class="fd-number mono" style="margin-left:auto">09</div>
+              </div>
+              <h3>Progress Analytics</h3>
+              <p class="fd-desc-sm">Deep data on your study patterns — where you're improving, where you're wasting time, and exactly what the AI recommends to fix it.</p>
+              <div class="analytics-mini">
+                <div class="anal-stat"><span style="color:var(--green);font-size:1.3rem;font-weight:800">+31%</span><p>Score improvement this month</p></div>
+                <div class="anal-stat"><span style="color:var(--blue-bright);font-size:1.3rem;font-weight:800">87%</span><p>Consistency rate</p></div>
+                <div class="anal-stat"><span style="color:var(--amber);font-size:1.3rem;font-weight:800">2.1h</span><p>Avg daily study time</p></div>
+              </div>
+              <div class="fd-tags">
+                <span>📊 Visual charts</span><span>🕐 Time patterns</span><span>🔮 Predictions</span>
+              </div>
+              <a href="analytics.html" class="btn btn-ghost" style="padding:0;margin-top:12px;">View Analytics →</a>
+            </div>
+          </article>
+
+          <!-- 10 — AI Guidance -->
+          <article class="fd-card reveal reveal-delay-1" data-category="learning" id="f-guidance">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(37,99,235,0.12);border-color:rgba(37,99,235,0.25)">🤖</div>
+                <div class="fd-number mono" style="margin-left:auto">10</div>
+              </div>
+              <h3>AI Guidance Assistant</h3>
+              <p class="fd-desc-sm">Your personal academic mentor — available every morning with fresh, data-driven advice on what to focus on, how to prepare for upcoming tests, and how to stay on track.</p>
+              <div class="guidance-card">
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
+                  <span>🤖</span><span style="font-size:0.72rem;font-weight:700;color:var(--blue-glow);text-transform:uppercase;letter-spacing:0.06em">Daily Guidance — Today</span>
+                </div>
+                <p style="font-size:0.83rem;color:var(--text-secondary);line-height:1.6">"Your Chemistry consistency has been weak for 3 days. Your Physics test is in 5 days. Prioritize Thermodynamics today — it carries 25% of marks. Skip social media between 6–9 PM. You can do this."</p>
+                <div style="margin-top:12px;display:flex;gap:8px">
+                  <span class="badge badge-blue">📋 Test in 5 days</span>
+                  <span class="badge badge-amber">⚠ Chem needs work</span>
+                </div>
+              </div>
+              <div class="fd-tags" style="margin-top:12px">
+                <span>🎯 Exam prep</span><span>💡 Daily advice</span><span>📣 Mentorship</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11 — Notes -->
+          <article class="fd-card reveal reveal-delay-2" data-category="planning" id="f-notes">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(37,99,235,0.12);border-color:rgba(37,99,235,0.25)">📝</div>
+                <div class="fd-number mono" style="margin-left:auto">11</div>
+              </div>
+              <h3>Notes, Tasks & Assignments</h3>
+              <p class="fd-desc-sm">AI-powered note management. Paste long notes, get concise summaries. Add homework deadlines and the AI prioritizes them. Everything organized by subject and date, automatically.</p>
+              <div class="notes-preview">
+                <div class="note-item">
+                  <span class="note-subject">📐 Math</span>
+                  <span class="note-title">Integration methods — Chapter 7</span>
+                  <span class="note-ai">AI summarized ✓</span>
+                </div>
+                <div class="note-item urgent-note">
+                  <span class="note-subject">📋 HW</span>
+                  <span class="note-title">Chemistry assignment due tomorrow</span>
+                  <span class="note-ai" style="color:var(--red)">Due in 18h ⚠</span>
+                </div>
+                <div class="note-item">
+                  <span class="note-subject">🔬 Bio</span>
+                  <span class="note-title">Cell division notes — Chapter 10</span>
+                  <span class="note-ai">Flashcards ready ✓</span>
+                </div>
+              </div>
+              <a href="notes.html" class="btn btn-ghost" style="padding:0;margin-top:12px;">Open Notes →</a>
+            </div>
+          </article>
+
+          <!-- 12 — Personalization -->
+          <article class="fd-card reveal" data-category="learning" id="f-personalization">
+            <div class="fd-card-inner fd-card-inner-compact">
+              <div class="fd-compact-top">
+                <div class="icon-box" style="background:rgba(245,158,11,0.1);border-color:rgba(245,158,11,0.2)">✨</div>
+                <div class="fd-number mono" style="margin-left:auto">12</div>
+              </div>
+              <h3>Deep Personalization Engine</h3>
+              <p class="fd-desc-sm">One size never fits all students. Study Buddy AI adapts to your exact learning style, pace, available time, difficulty preference, and goals — then evolves as you grow.</p>
+              <div class="personalization-grid">
+                <div class="pers-item"><span>🏫</span><p>School Student</p></div>
+                <div class="pers-item"><span>📋</span><p>Board Exams</p></div>
+                <div class="pers-item"><span>🎯</span><p>JEE / NEET</p></div>
+                <div class="pers-item"><span>🌱</span><p>Self-Learner</p></div>
+                <div class="pers-item"><span>👁️</span><p>Visual Learner</p></div>
+                <div class="pers-item"><span>📖</span><p>Concept-First</p></div>
+                <div class="pers-item"><span>✏️</span><p>Practice-Heavy</p></div>
+                <div class="pers-item"><span>⏱️</span><p>Time-Crunched</p></div>
+              </div>
+              <a href="signup.html" class="btn btn-ghost" style="padding:0;margin-top:12px;">Personalize My Plan →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ COMPARISON TABLE ═══ -->
+    <section class="section comparison-section">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Why Study Buddy AI</span>
+          <h2 class="section-title">Everything you need.<br><span class="text-gradient">Nothing you don't.</span></h2>
+        </div>
+        <div class="comparison-table reveal mt-48">
+          <div class="ct-header">
+            <div class="ct-feature-col">Feature</div>
+            <div class="ct-col">Regular Study Apps</div>
+            <div class="ct-col ct-col-highlight">Study Buddy AI</div>
+            <div class="ct-col">Human Tutor</div>
+          </div>
+          <div class="ct-row"><div class="ct-feature">Personalized daily plan</div><div class="ct-val">✗</div><div class="ct-val ct-val-yes">✓ AI-generated</div><div class="ct-val">✓ manual</div></div>
+          <div class="ct-row"><div class="ct-feature">Doubt solving 24/7</div><div class="ct-val">✗</div><div class="ct-val ct-val-yes">✓ instant AI</div><div class="ct-val">✗ limited hours</div></div>
+          <div class="ct-row"><div class="ct-feature">Performance tracking</div><div class="ct-val">Basic</div><div class="ct-val ct-val-yes">✓ Advanced AI</div><div class="ct-val">✗</div></div>
+          <div class="ct-row"><div class="ct-feature">Distraction blocking</div><div class="ct-val">✗</div><div class="ct-val ct-val-yes">✓ Built-in</div><div class="ct-val">✗</div></div>
+          <div class="ct-row"><div class="ct-feature">Spaced repetition</div><div class="ct-val">✗</div><div class="ct-val ct-val-yes">✓ Automatic</div><div class="ct-val">✗</div></div>
+          <div class="ct-row"><div class="ct-feature">Adapts to your pace</div><div class="ct-val">✗</div><div class="ct-val ct-val-yes">✓ Real-time AI</div><div class="ct-val">Partially</div></div>
+          <div class="ct-row"><div class="ct-feature">Gamification & rewards</div><div class="ct-val">Basic</div><div class="ct-val ct-val-yes">✓ Full system</div><div class="ct-val">✗</div></div>
+          <div class="ct-row"><div class="ct-feature">Monthly cost</div><div class="ct-val">₹99–500</div><div class="ct-val ct-val-yes">₹0–299</div><div class="ct-val">₹2,000–10,000</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FINAL CTA ═══ -->
+    <section class="section" style="background:var(--bg-surface)">
+      <div class="container">
+        <div class="cta-box reveal" style="background:var(--bg-card)">
+          <div class="cta-glow"></div>
+          <span class="section-label">Get Started</span>
+          <h2 style="margin-top:16px;font-size:clamp(1.8rem,4vw,2.8rem)">Ready to activate your<br><span class="text-gradient">Academic OS?</span></h2>
+          <p style="color:var(--text-secondary);max-width:480px;margin:16px auto">All 12 features. One platform. Free to start. The smartest students are already inside.</p>
+          <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+            <a href="signup.html" class="btn btn-primary btn-lg">🚀 Start Free Today</a>
+            <a href="pricing.html" class="btn btn-secondary btn-lg">View Pricing →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="components.js"></script>
+  <script src="nav.js"></script>
+  <script src="features.js"></script>
+</body>
+</html>
